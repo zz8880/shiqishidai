@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FF1976D2</color>
+    <color name="colorPrimaryDark">#FF0D47A1</color>
+    <color name="colorAccent">#FF448AFF</color>
+
+    <color name="float_button_normal">#CC607D8B</color>
+    <color name="float_button_running">#CC4CAF50</color>
+    <color name="float_button_stopped">#CC9E9E9E</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="semi_transparent">#80000000</color>
+    <color name="region_stroke">#FFFF5722</color>
+    <color name="region_fill">#33FF5722</color>
+</resources>

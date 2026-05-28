@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">石器助手</string>
+    <string name="accessibility_description">石器时代辅助工具需要无障碍服务来模拟点击操作</string>
+    <string name="start_overlay">启动悬浮窗</string>
+    <string name="stop">停止</string>
+    <string name="start">启动</string>
+    <string name="settings">设置</string>
+    <string name="task_text_hint">任务文字</string>
+    <string name="priority">优先级</string>
+    <string name="timeout_count">超时次数</string>
+    <string name="normal_offset">正常偏移</string>
+    <string name="fail_offset">失败偏移</string>
+    <string name="fail_texts">失败判断文字</string>
+    <string name="math_enabled">四则运算</string>
+    <string name="ocr_region">OCR区域</string>
+    <string name="interval">运行间隔(ms)</string>
+    <string name="add_task">添加任务</string>
+    <string name="set_region">设置区域</string>
+    <string name="clear_region">清除区域</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="confirm_region">确认区域</string>
+
+    <string name="permission_overlay_title">悬浮窗权限</string>
+    <string name="permission_overlay_desc">需要在其他应用上方显示悬浮窗控制按钮</string>
+    <string name="permission_accessibility_title">无障碍服务</string>
+    <string name="permission_accessibility_desc">需要无障碍服务来模拟点击操作</string>
+    <string name="permission_projection_title">截屏权限</string>
+    <string name="permission_projection_desc">需要截屏权限来识别屏幕内容</string>
+
+    <string name="notification_channel">任务运行</string>
+    <string name="notification_running">石器助手运行中</string>
+    <string name="notification_stopped">石器助手已停止</string>
+</resources>
